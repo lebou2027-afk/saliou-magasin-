@@ -1,4 +1,7 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>SALIOU MAGASIN</title>
+<!DOCTYPE html><html lang="fr"><head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#155E2D">
+  <meta charset="utf-8"><title>SALIOU MAGASIN</title>
 <meta name="claude:search" content="Logiciel de gestion commerciale SALIOU MAGASIN : clients, fournisseurs, produits, stocks, vente rapide, factures, proforma, bons de commande et de livraison, devis, charges, prêts, dépôts, rapports et utilisateurs. Aspect vert et orange, données gardées dans le navigateur.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
@@ -361,4 +364,10 @@ if(page=='vente'||(page=='appro'&&lv(page)>1)||(DT[page]&&lv(page)>1))ctd();$('o
 document.addEventListener('pointermove',e=>{const b=e.target.closest&&e.target.closest('.pc');if(!b||!(e.buttons||e.pointerType=='touch'))return;const r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;b.style.transform=`translate(${x*14}px,${y*10}px) scale(.95,.97) rotate(${x*3}deg)`});
 ['pointerup','pointercancel','pointerleave'].forEach(t=>document.addEventListener(t,e=>{const b=e.target.closest&&e.target.closest('.pc');if(b)b.style.transform=''},true));
 nz();render();
-</script></body></html>
+</script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }
+</script>
+</body></html>
